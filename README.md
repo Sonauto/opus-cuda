@@ -1,5 +1,12 @@
 # opus-cuda
 
+## 187,000× real time on one RTX 4090
+### bit-exact with libopus · 14× libopus on 32 CPU threads (13,000×)
+
+<sub>1,024 songs (64 hours of audio) decoded end to end through the torch binding in 1.2 s, default (exact) mode.
+Fast mode, within 5 × 10⁻⁷ of libopus: 209,000×. libopus 1.6.1 on a 16-core / 32-thread Ryzen 9 9950X3D, one song
+per thread: 13,000×.</sub>
+
 > **Note:** everything in this repository was written by AI coding agents (Claude), including this README; a
 > person directed the work but did not write the code. The README is dense and written for completeness, not for
 > easy reading: rather than reading it front to back, consider giving the repository to an AI agent and asking it your
