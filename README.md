@@ -1,5 +1,10 @@
 # opus-cuda
 
+> **Note:** everything in this repository was written by AI coding agents (Claude), including this README; a
+> person directed the work but did not write the code. The README is dense and written for completeness, not for
+> easy reading: rather than reading it front to back, consider giving the repository to an AI agent and asking it your
+> questions.
+
 Batch decoding of Opus (CELT) audio on NVIDIA GPUs.
 
 A CPU decodes one Opus stream at a time, packet after packet. This decoder takes a whole batch of Ogg Opus files and
